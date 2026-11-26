@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth Map | Grupo Propenza - Diagnóstico e Estudo Estratégico de Crescimento</title>
+  <meta name="description" content="Estudo de mercado e tráfego guiado por dados para empresas que faturam a partir de R$ 80 mil/mês. Descubra onde investir e o que cortar.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/propenza_star.png">
+
+  <!-- Google Fonts Poppins / Gilroy Fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-variant="A">
+
+  <!-- Preview Bar para Teste A/B das 4 Variantes -->
+  <div class="variant-banner">
+    <div>
+      <span style="color: var(--gold-start); font-weight: 700;">TESTE A/B:</span> 
+      <span style="color: var(--color-text-muted);">Selecione a variante da Dobra 1:</span>
+    </div>
+    <div class="variant-btn-group">
+      <button type="button" class="variant-btn active" data-v="A" title="Dor do retorno">Versão A (Retorno)</button>
+      <button type="button" class="variant-btn" data-v="B" title="Dor da decisão">Versão B (Decisão)</button>
+      <button type="button" class="variant-btn" data-v="C" title="Validar trabalho atual">Versão C (Auditoria)</button>
+      <button type="button" class="variant-btn" data-v="D" title="Planejamento 2027">Versão D (2027)</button>
+    </div>
+  </div>
+
+  <!-- Menu Fixo no Topo com Logo Horizontal Oficial Rotacionado -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" title="Grupo Propenza">
+        <img src="assets/propenza_logo_horizontal.png" alt="Grupo Propenza - Crescimento guiado por dados" style="height: 38px; width: auto; object-fit: contain;">
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#investimento">Investimento</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="btn btn-gold open-modal-btn">
+        Candidatar minha empresa
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       DOBRA 1: HERO (FOTO CHAMATIVA & GLASS BADGES)
+       ========================================== -->
+  <section class="section" id="hero" style="padding-top: 160px; padding-bottom: 70px;">
+    <!-- Iluminações de fundo #f1e8d4 -->
+    <div class="ambient-glow" style="width: 500px; height: 500px; top: 10%; right: 5%;"></div>
+    <div class="ambient-glow-subtle" style="width: 400px; height: 400px; top: 40%; left: -5%;"></div>
+
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: center;">
+        
+        <!-- Conteúdo do Hero que varia entre A, B, C e D -->
+        <div class="reveal-on-scroll">
+          <div class="eyebrow" id="hero-eyebrow">Growth Map | Grupo Propenza</div>
+          
+          <h1 id="hero-headline" style="font-size: clamp(2.3rem, 4.2vw, 3.6rem); margin-bottom: 24px; font-weight: 800; line-height: 1.1;">
+            Você investe em marketing todo mês. <span class="font-gold-gradient">Sabe dizer exatamente o que volta?</span>
+          </h1>
+
+          <p id="hero-subheadline" style="font-size: 1.125rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 32px; max-width: 620px;">
+            O Growth Map é um estudo de mercado e de tráfego feito só para a sua empresa. Cruzamos os seus dados internos com tudo o que existe de informação externa e entregamos um diagnóstico claro: onde você está, o que funciona, o que está drenando verba e para onde direcionar o próximo real investido.
+          </p>
+
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px;">
+            <button type="button" class="btn btn-gold open-modal-btn" style="padding: 18px 42px; font-size: 1.05rem;">
+              Quero me candidatar ao Growth Map
+            </button>
+            <span class="microcopy" id="hero-microcopy">
+              Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.
+            </span>
+          </div>
+        </div>
+
+        <!-- Visual Hero: Foto Chamativa da Aiesa com Badges Flutuantes -->
+        <div class="reveal-on-scroll" style="position: relative; display: flex; justify-content: center;">
+          <div style="position: relative; width: 100%; max-width: 460px;">
+            <!-- Glow difuso na silhueta -->
+            <div class="ambient-glow" style="width: 380px; height: 380px; top: 15%; left: 10%; filter: blur(70px); opacity: 0.3;"></div>
+            
+            <!-- Foto de Destaque Aiesa Propenza (Camisa Bordô + Monumento Escadas) -->
+            <img src="assets/aiesa_hero_red.png" alt="Aiesa Propenza - Growth Map" style="width: 100%; height: auto; display: block; position: relative; z-index: 1; filter: contrast(1.05) drop-shadow(0 20px 40px rgba(0,0,0,0.85));">
+            
+            <!-- Badge 1 (Superior Direito): R$ 997 -->
+            <div style="position: absolute; top: 6px; right: -28px; background: rgba(12, 11, 26, 0.94); backdrop-filter: blur(14px); border: 1px solid var(--gold-start); padding: 12px 20px; box-shadow: 0 16px 36px rgba(0,0,0,0.7); z-index: 2;">
+              <div style="font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-start); font-weight: 800;">DIAGNÓSTICO 360°</div>
+              <div style="font-size: 1.25rem; font-weight: 900; color: #fff;">R$ 997 <span style="font-size: 0.75rem; font-weight: 500; color: var(--color-text-muted);">/ taxa única</span></div>
+            </div>
+
+            <!-- Badge 2 (Inferior Esquerdo): Dados Auditados -->
+            <div style="position: absolute; bottom: 24px; left: -16px; background: rgba(12, 11, 26, 0.94); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.22); padding: 12px 18px; box-shadow: 0 16px 36px rgba(0,0,0,0.7); z-index: 2;">
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <span style="display: inline-block; width: 8px; height: 8px; background: #3ddc84;"></span>
+                <span style="font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: #fff; font-weight: 700;">DADOS AUDITADOS</span>
+              </div>
+              <div style="font-size: 0.9375rem; font-weight: 700; color: var(--color-illumination); margin-top: 3px;">Tráfego + Operação + Mercado</div>
+            </div>
+
+            <!-- Badge 3 (Lateral): Experiência de Mercado -->
+            <div style="position: absolute; top: 32%; left: -22px; background: rgba(19, 18, 39, 0.92); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.15); padding: 8px 14px; box-shadow: 0 12px 30px rgba(0,0,0,0.6); z-index: 2;">
+              <span style="font-size: 0.8125rem; font-weight: 700; color: #fff;">+10 Anos de Grupo</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Faixa Contínua de Logos de Clientes (Ticker Hero) -->
+    <div style="border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: 64px; padding-top: 32px;">
+      <div style="text-align: center; margin-bottom: 18px; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-text-dim); font-weight: 600;">
+        Empresas e marcas impactadas pela metodologia do Grupo Propenza
+      </div>
+            <div class="ticker-wrap">
+        <div class="ticker">
+          <div class="ticker-item"><img src="assets/client_johnson_mono.png" alt="Johnson & Johnson"></div>
+          <div class="ticker-item"><img src="assets/client_jetink_mono.png" alt="Jetink"></div>
+          <div class="ticker-item"><img src="assets/client_schifler_mono.png" alt="J.E. Schifler Transportes"></div>
+          <div class="ticker-item"><img src="assets/client_villavida_mono.png" alt="Villa Vida"></div>
+          <div class="ticker-item"><img src="assets/client_watermeyer_mono.png" alt="WaterMeyer"></div>
+          <div class="ticker-item"><img src="assets/client_sangiacomo_mono.png" alt="Sangiacomo"></div>
+          <div class="ticker-item"><img src="assets/client_pulpo_mono.png" alt="Pulpo"></div>
+          <div class="ticker-item"><img src="assets/client_wizechats_mono.png" alt="Wizechats"></div>
+          <div class="ticker-item"><img src="assets/client_betao_mono.png" alt="Pousada do Betão"></div>
+          <div class="ticker-item"><img src="assets/client_dr_danilo_mono.png" alt="Pedro Zangrande"></div>
+          <div class="ticker-item"><img src="assets/client_festas_mono.png" alt="Festas e Essências"></div>
+          <div class="ticker-item"><img src="assets/client_niaraprintes_mono.png" alt="Niara Printes"></div>
+          <div class="ticker-item"><img src="assets/client_holidaybahia_mono.png" alt="Holiday Bahia"></div>
+          <div class="ticker-item"><img src="assets/client_wizemeet_mono.png" alt="Wizemeet"></div>
+          <div class="ticker-item"><img src="assets/client_hotel4_mono.png" alt="Hotel 4 Estações"></div>
+          <div class="ticker-item"><img src="assets/client_chatadv_mono.png" alt="ChatADV"></div>
+          <div class="ticker-item"><img src="assets/client_arteemcores_mono.png" alt="Arte em Cores"></div>
+          <div class="ticker-item"><img src="assets/client_fabiolacampos_mono.png" alt="Fabíola Campos"></div>
+          <div class="ticker-item"><img src="assets/client_gerencit_mono.png" alt="GerencIT"></div>
+          <div class="ticker-item"><img src="assets/client_jmc_mono.png" alt="JMC"></div>
+          <div class="ticker-item"><img src="assets/client_kitofer_mono.png" alt="Kitofer"></div>
+
+          <div class="ticker-item"><img src="assets/client_johnson_mono.png" alt="Johnson & Johnson"></div>
+          <div class="ticker-item"><img src="assets/client_jetink_mono.png" alt="Jetink"></div>
+          <div class="ticker-item"><img src="assets/client_schifler_mono.png" alt="J.E. Schifler Transportes"></div>
+          <div class="ticker-item"><img src="assets/client_villavida_mono.png" alt="Villa Vida"></div>
+          <div class="ticker-item"><img src="assets/client_watermeyer_mono.png" alt="WaterMeyer"></div>
+          <div class="ticker-item"><img src="assets/client_sangiacomo_mono.png" alt="Sangiacomo"></div>
+          <div class="ticker-item"><img src="assets/client_pulpo_mono.png" alt="Pulpo"></div>
+          <div class="ticker-item"><img src="assets/client_wizechats_mono.png" alt="Wizechats"></div>
+          <div class="ticker-item"><img src="assets/client_betao_mono.png" alt="Pousada do Betão"></div>
+          <div class="ticker-item"><img src="assets/client_dr_danilo_mono.png" alt="Pedro Zangrande"></div>
+          <div class="ticker-item"><img src="assets/client_festas_mono.png" alt="Festas e Essências"></div>
+          <div class="ticker-item"><img src="assets/client_niaraprintes_mono.png" alt="Niara Printes"></div>
+          <div class="ticker-item"><img src="assets/client_holidaybahia_mono.png" alt="Holiday Bahia"></div>
+          <div class="ticker-item"><img src="assets/client_wizemeet_mono.png" alt="Wizemeet"></div>
+          <div class="ticker-item"><img src="assets/client_hotel4_mono.png" alt="Hotel 4 Estações"></div>
+          <div class="ticker-item"><img src="assets/client_chatadv_mono.png" alt="ChatADV"></div>
+          <div class="ticker-item"><img src="assets/client_arteemcores_mono.png" alt="Arte em Cores"></div>
+          <div class="ticker-item"><img src="assets/client_fabiolacampos_mono.png" alt="Fabíola Campos"></div>
+          <div class="ticker-item"><img src="assets/client_gerencit_mono.png" alt="GerencIT"></div>
+          <div class="ticker-item"><img src="assets/client_jmc_mono.png" alt="JMC"></div>
+          <div class="ticker-item"><img src="assets/client_kitofer_mono.png" alt="Kitofer"></div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 2: O GROWTH MAP: O PRIMEIRO PASSO (MAIS ESCURA)
+       ========================================== -->
+  <section class="section section-darker" id="primeiro-passo">
+    <!-- Marca d'água sutil do símbolo Propenza -->
+    <img src="assets/propenza_star.png" alt="" class="bg-watermark bg-watermark-star" style="width: 540px; right: -100px; top: -60px;">
+
+    <div class="container">
+      <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 56px;">
+        <div class="eyebrow">O primeiro passo</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 20px;">
+          Antes de executar, é preciso <span class="font-gold-gradient">saber onde você está.</span>
+        </h2>
+        <p style="font-size: 1.125rem; color: var(--color-text-muted); line-height: 1.6;">
+          A maior parte das empresas contrata execução antes de ter diagnóstico: anúncio, conteúdo, site, agência. O Growth Map inverte a ordem. É um estudo exclusivo do Grupo Propenza que reúne em um só documento o que normalmente fica espalhado: seus dados internos, o mercado, os concorrentes, os canais e a sua presença digital.
+        </p>
+      </div>
+
+      <!-- Três Usos em 3 Cards sem border-radius e traçados brancos -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+        <div class="outline-card reveal-on-scroll">
+          <div style="font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-start); font-weight: 700; margin-bottom: 12px;">Momento 01</div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 14px; color: #fff;">Antes de contratar</h3>
+          <p style="color: var(--color-text-muted); line-height: 1.55;">
+            Antes de contratar: entenda o que sua empresa precisa de verdade antes de assinar com agência ou assessoria.
+          </p>
+        </div>
+
+        <div class="outline-card reveal-on-scroll" style="border-color: rgba(215, 175, 111, 0.4);">
+          <div style="font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-start); font-weight: 700; margin-bottom: 12px;">Momento 02</div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 14px; color: #fff;">Durante um contrato</h3>
+          <p style="color: var(--color-text-muted); line-height: 1.55;">
+            Durante um contrato: valide se o trabalho atual está no caminho certo.
+          </p>
+        </div>
+
+        <div class="outline-card reveal-on-scroll">
+          <div style="font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-start); font-weight: 700; margin-bottom: 12px;">Momento 03</div>
+          <h3 style="font-size: 1.35rem; margin-bottom: 14px; color: #fff;">Antes de investir mais</h3>
+          <p style="color: var(--color-text-muted); line-height: 1.55;">
+            Antes de investir mais: saiba quanto e onde colocar o próximo orçamento.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 3: O QUE O ESTUDO ANALISA (BRANCA 1/3)
+       ========================================== -->
+  <section class="section section-white" id="o-que-analisa">
+    <div class="container">
+      <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 56px;">
+        <div class="eyebrow eyebrow-dark">O que está dentro</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px;">
+          Dados internos e externos, no mesmo documento.
+        </h2>
+        <p style="font-size: 1.05rem; color: var(--color-text-dark-muted);">
+          Nada de modelo genérico ou relatório pronto de ferramenta. Cada Growth Map é construído sob medida com a inteligência real do seu negócio.
+        </p>
+      </div>
+
+      <!-- 2 Colunas Analíticas -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin-bottom: 48px;">
+        
+        <!-- Coluna 1: Por Dentro -->
+        <div class="outline-card-white reveal-on-scroll">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+            <span style="width: 12px; height: 12px; background: #131227;"></span>
+            <h3 style="font-size: 1.4rem; color: #131227;">Por dentro <span style="font-weight: 400; font-size: 1rem; color: #635f75;">(a sua operação)</span></h3>
+          </div>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #131227; font-weight: 700;">—</span>
+              Contas de anúncio, histórico de investimento e resultado real por canal
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #131227; font-weight: 700;">—</span>
+              Analytics e rastreamento (o que está medido e o que está passando batido)
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #131227; font-weight: 700;">—</span>
+              Funil comercial: velocidade de resposta, follow-up e taxa de conversão
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #131227; font-weight: 700;">—</span>
+              Relatórios e entregas da agência ou do time interno atual
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #131227; font-weight: 700;">—</span>
+              Indicadores fundamentais: CAC, ticket médio, margem de contribuição e payback
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coluna 2: Por Fora -->
+        <div class="outline-card-white reveal-on-scroll">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 20px;">
+            <span style="width: 12px; height: 12px; background: #d7af6f;"></span>
+            <h3 style="font-size: 1.4rem; color: #131227;">Por fora <span style="font-weight: 400; font-size: 1rem; color: #635f75;">(o mercado e a presença)</span></h3>
+          </div>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #d7af6f; font-weight: 700;">—</span>
+              Tamanho e comportamento da demanda no seu segmento de mercado
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #d7af6f; font-weight: 700;">—</span>
+              Concorrentes diretos: posicionamento de marca, canais ativos e ofertas
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #d7af6f; font-weight: 700;">—</span>
+              Volume de busca no Google e oportunidades inexploradas de SEO
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #d7af6f; font-weight: 700;">—</span>
+              Site: velocidade de carregamento, experiência do usuário e caminhos de conversão
+            </li>
+            <li style="display: flex; gap: 12px; font-size: 0.95rem; color: #333145;">
+              <span style="color: #d7af6f; font-weight: 700;">—</span>
+              Instagram, LinkedIn e demais pontos de contato institucionais
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Faixa de Prova Real no Estudo (Dobra 3) -->
+      <div class="reveal-on-scroll" style="margin-bottom: 40px; padding: 24px; background: #f8fafc; border: 1px solid #e2e8f0;">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="display: inline-block; width: 8px; height: 8px; background: var(--gold-start);"></span>
+            <span style="font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.12em; color: #131227; font-weight: 800;">
+              Exemplos Reais Extraídos de Growth Maps Entregues
+            </span>
+          </div>
+          <span style="font-size: 0.75rem; color: #64748b; font-weight: 600;">
+            Clique para ampliar em alta definição
+          </span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+          <!-- Card Print 4: Benchmark SEO -->
+          <div class="print-card-interactive print-lightbox-trigger" data-print-src="assets/print_4.png" data-print-title="Benchmark de Tráfego Orgânico & SEO dos Concorrentes" style="cursor: pointer; border: 1px solid #cbd5e1; background: #000; overflow: hidden; position: relative;">
+            <div style="position: relative; overflow: hidden; height: 160px;">
+              <img src="assets/print_4.png" alt="Benchmark de SEO dos Concorrentes" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform 0.3s ease;">
+            </div>
+            <div style="background: #0c0b1a; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.08);">
+              <span style="font-size: 0.8125rem; font-weight: 700; color: #ffffff;">Benchmark de Tráfego dos Concorrentes</span>
+              <span style="font-size: 0.75rem; font-weight: 800; color: var(--gold-start);">AMPLIAR 🔍</span>
+            </div>
+          </div>
+
+          <!-- Card Print 2: Demanda Regional -->
+          <div class="print-card-interactive print-lightbox-trigger" data-print-src="assets/print_2.png" data-print-title="Concentração Geográfica de Demanda por Região" style="cursor: pointer; border: 1px solid #cbd5e1; background: #000; overflow: hidden; position: relative;">
+            <div style="position: relative; overflow: hidden; height: 160px;">
+              <img src="assets/print_2.png" alt="Mapeamento de Demanda Geográfica" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform 0.3s ease;">
+            </div>
+            <div style="background: #0c0b1a; padding: 10px 14px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.08);">
+              <span style="font-size: 0.8125rem; font-weight: 700; color: #ffffff;">Mapeamento Geográfico de Demanda</span>
+              <span style="font-size: 0.75rem; font-weight: 800; color: var(--gold-start);">AMPLIAR 🔍</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faixa de Respostas Finais -->
+      <div class="reveal-on-scroll" style="background: #131227; color: #ffffff; padding: 40px; border: 1px solid rgba(19, 18, 39, 0.1);">
+        <div style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-start); font-weight: 700; margin-bottom: 20px;">
+          Ao final do Growth Map, você sabe responder com precisão:
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> Onde a minha empresa está hoje, de verdade?
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> Minha agência ou time está fazendo um bom trabalho?
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> Quanto devo investir em marketing todo mês?
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> Em quais canais investir, e em quais não colocar verba?
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> O que está bom e o que está drenando caixa?
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+            <span style="color: var(--gold-start);">✔</span> Meu site converte? Meu rastreamento funciona?
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 4: PARA QUEM É (MAIS ESCURA)
+       ========================================== -->
+  <section class="section section-darker" id="para-quem-e">
+    <!-- Marca d'água sutil -->
+    <img src="assets/propenza_star.png" alt="" class="bg-watermark bg-watermark-star" style="width: 480px; left: -100px; bottom: -50px;">
+
+    <div class="container">
+      <div class="reveal-on-scroll" style="text-align: center; max-width: 750px; margin: 0 auto 56px;">
+        <div class="eyebrow" style="justify-content: center;">Para quem é</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px;">
+          Para empresas que já têm tração e querem <span class="font-gold-gradient">crescer com método.</span>
+        </h2>
+        <p style="color: var(--color-text-muted); font-size: 1.05rem;">
+          O Growth Map é desenhado para negócios estruturados que precisam de clareza estratégica e não têm tempo a perder com testes amadores.
+        </p>
+      </div>
+
+      <!-- Dois Blocos Comparativos -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
+        <!-- É para você se -->
+        <div class="outline-card reveal-on-scroll" style="border-color: rgba(215, 175, 111, 0.4); background: rgba(24, 23, 51, 0.4);">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 24px;">
+            <span style="background: var(--gold-start); color: #131227; font-weight: 800; padding: 4px 10px; font-size: 0.75rem;">QUALIFICADO</span>
+            <h3 style="font-size: 1.35rem; color: #fff;">É para você se:</h3>
+          </div>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+            <li style="display: flex; gap: 12px; color: var(--color-text-light);">
+              <span style="color: var(--gold-start); font-weight: 700;">✓</span>
+              <span>Seu faturamento é a partir de <strong>R$ 80 mil por mês</strong></span>
+            </li>
+            <li style="display: flex; gap: 12px; color: var(--color-text-light);">
+              <span style="color: var(--gold-start); font-weight: 700;">✓</span>
+              <span>Você já investe em marketing ou vai investir</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: var(--color-text-light);">
+              <span style="color: var(--gold-start); font-weight: 700;">✓</span>
+              <span>Você tem agência, gestor ou equipe interna (ou ainda vai contratar)</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: var(--color-text-light);">
+              <span style="color: var(--gold-start); font-weight: 700;">✓</span>
+              <span>Você quer decisões baseadas em dados, não em suposição</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: var(--color-text-light);">
+              <span style="color: var(--gold-start); font-weight: 700;">✓</span>
+              <span>O decisor (sócio, fundador ou diretor) participa da conversa</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Pode não ser para você se -->
+        <div class="outline-card reveal-on-scroll" style="border-color: var(--border-white-faint);">
+          <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 24px;">
+            <span style="background: rgba(255, 255, 255, 0.1); color: var(--color-text-muted); font-weight: 800; padding: 4px 10px; font-size: 0.75rem;">DESQUALIFICADO</span>
+            <h3 style="font-size: 1.35rem; color: #fff;">Pode não ser para você se:</h3>
+          </div>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+            <li style="display: flex; gap: 12px; color: var(--color-text-muted);">
+              <span style="color: #ef4444; font-weight: 700;">✕</span>
+              <span>Você busca apenas execução avulsa</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: var(--color-text-muted);">
+              <span style="color: #ef4444; font-weight: 700;">✕</span>
+              <span>Ainda não tem faturamento recorrente</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 5: COMO FUNCIONA (LINHA DO TEMPO)
+       ========================================== -->
+  <section class="section" id="como-funciona">
+    <!-- Textura sutil arquitetônica -->
+    <img src="assets/growth_stairs_texture.jpg" alt="" class="bg-watermark bg-watermark-photo" style="width: 100%; height: 100%; top: 0; left: 0; opacity: 0.022;">
+
+    <div class="container">
+      <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 56px;">
+        <div class="eyebrow">A jornada</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px;">
+          Da candidatura à apresentação do seu <span class="font-gold-gradient">Growth Map.</span>
+        </h2>
+        <p style="color: var(--color-text-muted); font-size: 1.05rem;">
+          Um processo enxuto, transparente e desenhado para respeitar o tempo dos sócios e executivos.
+        </p>
+      </div>
+
+      <!-- Linha do Tempo em 8 Etapas -->
+      <div class="timeline-grid">
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">01</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Candidatura</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Candidatura: você preenche o formulário (cerca de 1 minuto).
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">02</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Contato</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Contato: nosso time avalia o seu perfil e entra em contato pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">03</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Reunião de alinhamento (30 min)</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Reunião de alinhamento (30 min): conversa rápida para entender o seu momento, confirmar se o Growth Map faz sentido e alinhar o escopo.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">04</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Formalização</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Formalização: você formaliza o investimento de R$ 997 e assinamos o acordo de sigilo dos seus dados.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">05</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Briefing</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Briefing: enviamos um briefing objetivo, com os acessos e informações de que precisamos.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">06</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Análise (7 dias úteis)</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Análise (7 dias úteis): nossos especialistas analisam seus dados internos e o cenário externo.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">07</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Apresentação do Growth Map</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Apresentação do Growth Map: reunião ao vivo com a Aiesa Propenza para apresentar o estudo completo.
+          </p>
+        </div>
+
+        <div class="timeline-step reveal-on-scroll">
+          <div class="step-number">08</div>
+          <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">Depois</h4>
+          <p style="color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.5;">
+            Depois: o plano é seu. Você decide se executa com o seu time, com a sua agência ou com a assessoria da Propenza.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 6: O QUE VOCÊ RECEBE (COR PROFUNDA #070611 + ANIMAÇÃO SEQUENCIAL)
+       ========================================== -->
+  <section class="section section-deep-featured" id="entregaveis">
+    <!-- Marca d'água sutil de reunião/laptop -->
+    <img src="assets/aiesa_laptop.jpg" alt="" class="bg-watermark bg-watermark-photo" style="width: 100%; height: 100%; top: 0; left: 0; opacity: 0.035;">
+
+    <div class="container">
+      <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 56px;">
+        <div class="eyebrow">Entregáveis</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px;">
+          Um mapa completo, <span class="font-gold-gradient">apresentado ao vivo.</span>
+        </h2>
+        <p style="color: var(--color-text-muted); font-size: 1.05rem;">
+          Você não recebe apenas um arquivo PDF estático, mas uma orientação tática e estratégica completa em reunião gravada.
+        </p>
+      </div>
+
+      <!-- 2 Colunas de Itens com Aparição Sequencial no Scroll -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 40px;">
+        
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.05s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">01</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Diagnóstico da situação atual</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Diagnóstico da situação atual: onde a empresa está, com os números reais.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.12s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">02</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Avaliação do trabalho atual</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Avaliação do trabalho atual: agência, gestor ou equipe, com o que está certo e o que precisa ajustar.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.19s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">03</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Mapa de canais e investimento</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Mapa de canais e investimento: onde investir, onde não investir e uma faixa de investimento recomendada.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.26s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">04</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Análise de site e rastreamento</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Análise de site e rastreamento: o que converte, o que trava e o que não está sendo medido.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.33s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">05</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Auditoria de redes</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Auditoria de redes: Instagram, LinkedIn e demais pontos de contato.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.40s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">06</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Inteligência de mercado</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Inteligência de mercado e concorrentes.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; border-color: var(--gold-start); transition-delay: 0.47s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">07</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;" id="roadmap-deliverable-title">Roadmap priorizado</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Roadmap priorizado: o que corrigir primeiro, por impacto e esforço.</p>
+          </div>
+        </div>
+
+        <div class="outline-card stagger-card" style="display: flex; gap: 20px; align-items: flex-start; transition-delay: 0.54s;">
+          <div style="color: var(--gold-start); font-size: 1.5rem; line-height: 1; font-weight: 800;">08</div>
+          <div>
+            <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 6px;">Gravação da apresentação</h4>
+            <p style="color: var(--color-text-muted); font-size: 0.9rem;">Gravação da apresentação, para rever e compartilhar com sócios, time ou agência.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Formato Box -->
+      <div class="reveal-on-scroll" style="border: 1px solid rgba(255, 255, 255, 0.15); background: rgba(24, 23, 51, 0.5); padding: 24px 32px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+        <div>
+          <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold-start); font-weight: 700;">FORMATO DE ENTREGA</span>
+          <div style="font-size: 1.1rem; color: #fff; font-weight: 600; margin-top: 4px;">Dossiê Estratégico em PDF + Apresentação ao vivo gravada</div>
+        </div>
+        <button type="button" class="btn btn-gold open-modal-btn">
+          Garantir meu diagnóstico
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 7: PROVA E CLIENTES (CONTRASTE ALTO & TODOS OS LOGOS OFICIAIS)
+       ========================================== -->
+  <section class="section section-darker" id="prova-clientes">
+    <div class="container">
+      <div class="reveal-on-scroll" style="max-width: 800px; margin-bottom: 48px;">
+        <div class="eyebrow">Prova</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px; color: #fff;">
+          Como o Growth Map aparece <span class="font-gold-gradient">na prática.</span>
+        </h2>
+        <p style="font-size: 1.05rem; color: var(--color-text-muted);">
+          Metodologia testada e validada em centenas de diagnósticos em múltiplos segmentos de mercado.
+        </p>
+      </div>
+
+      <!-- Grade de 6 Prints Reais de Growth Maps Entregues -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-bottom: 36px;">
+        
+        <!-- Print 1: Demanda no Google -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_1.png" data-print-title="Comparativo de termos pesquisados no Google" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_1.png" alt="Comparativo de termos pesquisados no Google" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Comparativo de Termos de Busca</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Mapeamento de volume e sazonalidade de busca para identificar palavras com real intenção de fechamento e onde há demanda reprimida.
+            </p>
+          </div>
+        </div>
+
+        <!-- Print 2: Demanda Geográfica -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_2.png" data-print-title="Mapeamento de Demanda Geográfica por Região" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_2.png" alt="Mapeamento de Demanda Geográfica por Região" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Concentração Geográfica de Demanda</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Identificação dos estados e regiões com maior volume de buscas, permitindo segmentar verba de mídia onde o retorno é comprovadamente maior.
+            </p>
+          </div>
+        </div>
+
+        <!-- Print 4: Benchmark SEO & Tráfego Orgânico -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_4.png" data-print-title="Auditoria de Tráfego Orgânico e SEO" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_4.png" alt="Auditoria de Tráfego Orgânico e SEO" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Auditoria de Tráfego vs Concorrentes</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Curva real de acessos mensais do seu domínio em comparação direta com os principais concorrentes do seu segmento.
+            </p>
+          </div>
+        </div>
+
+        <!-- Print 5: Presença em Inteligência Artificial (GEO) -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_5.png" data-print-title="Auditoria de IAs: ChatGPT, Gemini e Google AI Overview" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_5.png" alt="Auditoria de IAs: ChatGPT, Gemini e Google AI Overview" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Auditoria de IAs (ChatGPT & Gemini)</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Teste empírico prompt a prompt para revelar se ferramentas de IA recomendam a sua empresa ou direcionam o cliente para o concorrente.
+            </p>
+          </div>
+        </div>
+
+        <!-- Print 6: Reputação de Marca & Mapa de Atributos -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_6.png" data-print-title="Reputação de Marca e Mapa de Atributos" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_6.png" alt="Reputação de Marca e Mapa de Atributos" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Mapa de Atributos e Reputação</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Radar semântico avaliando confiança, experiência de compra, custo-benefício e atendimento em relação ao padrão do mercado.
+            </p>
+          </div>
+        </div>
+
+        <!-- Print 3: Picos de Intenção e Demanda Temporal -->
+        <div class="outline-card reveal-on-scroll print-card-interactive print-lightbox-trigger" data-print-src="assets/print_3.png" data-print-title="Curva de Busca e Picos de Intenção de Compra" style="padding: 16px; background: rgba(24, 23, 51, 0.45);">
+          <div style="position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.1); background: #000;">
+            <img src="assets/print_3.png" alt="Curva de Busca e Picos de Intenção de Compra" style="width: 100%; height: auto; display: block; transition: transform 0.3s ease;">
+          </div>
+          <div style="margin-top: 14px;">
+            <h4 style="font-size: 1.05rem; color: #fff; margin-bottom: 6px;">Curvas de Intenção e Picos de Demanda</h4>
+            <p style="font-size: 0.8125rem; color: var(--color-text-muted); line-height: 1.45;">
+              Análise comparativa para prever janelas de alta conversão e estruturar verba antes que o custo por lead (CPL) encareça.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-bottom: 56px;">
+        <span style="font-size: 0.8125rem; color: var(--color-text-dim); font-weight: 500;">
+          * Trechos de Growth Maps entregues. Dados sensíveis e identificações dos clientes omitidos por sigilo (NDA).
+        </span>
+      </div>
+
+                  <!-- Carrossel de Clientes (Dobra 7) com Linha Apenas Acima do Título -->
+      <div class="reveal-on-scroll" style="border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: 60px; padding-top: 36px;">
+        <div style="text-align: center; max-width: 680px; margin: 0 auto 24px auto;">
+          <div class="eyebrow" style="margin-bottom: 6px;">Credibilidade e Mercado</div>
+          <h3 style="font-size: clamp(1.35rem, 2.2vw, 1.85rem); color: #ffffff; font-weight: 800; margin-bottom: 8px;">
+            Empresas que o <span class="font-propenza-gold">Grupo Propenza atende</span>
+          </h3>
+          <p style="font-size: 0.9375rem; color: var(--color-text-muted);">
+            Marcas em múltiplos segmentos de atuação validadas com inteligência estratégica orientada a dados.
+          </p>
+        </div>
+        
+        <div class="ticker-wrap" style="border: none !important; background: transparent !important; padding: 14px 0;">
+          <div class="ticker">
+          <div class="ticker-item"><img src="assets/client_johnson_mono.png" alt="Johnson & Johnson"></div>
+          <div class="ticker-item"><img src="assets/client_jetink_mono.png" alt="Jetink"></div>
+          <div class="ticker-item"><img src="assets/client_schifler_mono.png" alt="J.E. Schifler Transportes"></div>
+          <div class="ticker-item"><img src="assets/client_villavida_mono.png" alt="Villa Vida"></div>
+          <div class="ticker-item"><img src="assets/client_watermeyer_mono.png" alt="WaterMeyer"></div>
+          <div class="ticker-item"><img src="assets/client_sangiacomo_mono.png" alt="Sangiacomo"></div>
+          <div class="ticker-item"><img src="assets/client_pulpo_mono.png" alt="Pulpo"></div>
+          <div class="ticker-item"><img src="assets/client_wizechats_mono.png" alt="Wizechats"></div>
+          <div class="ticker-item"><img src="assets/client_betao_mono.png" alt="Pousada do Betão"></div>
+          <div class="ticker-item"><img src="assets/client_dr_danilo_mono.png" alt="Pedro Zangrande"></div>
+          <div class="ticker-item"><img src="assets/client_festas_mono.png" alt="Festas e Essências"></div>
+          <div class="ticker-item"><img src="assets/client_niaraprintes_mono.png" alt="Niara Printes"></div>
+          <div class="ticker-item"><img src="assets/client_holidaybahia_mono.png" alt="Holiday Bahia"></div>
+          <div class="ticker-item"><img src="assets/client_wizemeet_mono.png" alt="Wizemeet"></div>
+          <div class="ticker-item"><img src="assets/client_hotel4_mono.png" alt="Hotel 4 Estações"></div>
+          <div class="ticker-item"><img src="assets/client_chatadv_mono.png" alt="ChatADV"></div>
+          <div class="ticker-item"><img src="assets/client_arteemcores_mono.png" alt="Arte em Cores"></div>
+          <div class="ticker-item"><img src="assets/client_fabiolacampos_mono.png" alt="Fabíola Campos"></div>
+          <div class="ticker-item"><img src="assets/client_gerencit_mono.png" alt="GerencIT"></div>
+          <div class="ticker-item"><img src="assets/client_jmc_mono.png" alt="JMC"></div>
+          <div class="ticker-item"><img src="assets/client_kitofer_mono.png" alt="Kitofer"></div>
+
+          <div class="ticker-item"><img src="assets/client_johnson_mono.png" alt="Johnson & Johnson"></div>
+          <div class="ticker-item"><img src="assets/client_jetink_mono.png" alt="Jetink"></div>
+          <div class="ticker-item"><img src="assets/client_schifler_mono.png" alt="J.E. Schifler Transportes"></div>
+          <div class="ticker-item"><img src="assets/client_villavida_mono.png" alt="Villa Vida"></div>
+          <div class="ticker-item"><img src="assets/client_watermeyer_mono.png" alt="WaterMeyer"></div>
+          <div class="ticker-item"><img src="assets/client_sangiacomo_mono.png" alt="Sangiacomo"></div>
+          <div class="ticker-item"><img src="assets/client_pulpo_mono.png" alt="Pulpo"></div>
+          <div class="ticker-item"><img src="assets/client_wizechats_mono.png" alt="Wizechats"></div>
+          <div class="ticker-item"><img src="assets/client_betao_mono.png" alt="Pousada do Betão"></div>
+          <div class="ticker-item"><img src="assets/client_dr_danilo_mono.png" alt="Pedro Zangrande"></div>
+          <div class="ticker-item"><img src="assets/client_festas_mono.png" alt="Festas e Essências"></div>
+          <div class="ticker-item"><img src="assets/client_niaraprintes_mono.png" alt="Niara Printes"></div>
+          <div class="ticker-item"><img src="assets/client_holidaybahia_mono.png" alt="Holiday Bahia"></div>
+          <div class="ticker-item"><img src="assets/client_wizemeet_mono.png" alt="Wizemeet"></div>
+          <div class="ticker-item"><img src="assets/client_hotel4_mono.png" alt="Hotel 4 Estações"></div>
+          <div class="ticker-item"><img src="assets/client_chatadv_mono.png" alt="ChatADV"></div>
+          <div class="ticker-item"><img src="assets/client_arteemcores_mono.png" alt="Arte em Cores"></div>
+          <div class="ticker-item"><img src="assets/client_fabiolacampos_mono.png" alt="Fabíola Campos"></div>
+          <div class="ticker-item"><img src="assets/client_gerencit_mono.png" alt="GerencIT"></div>
+          <div class="ticker-item"><img src="assets/client_jmc_mono.png" alt="JMC"></div>
+          <div class="ticker-item"><img src="assets/client_kitofer_mono.png" alt="Kitofer"></div>
+        </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 8: A ESPECIALISTA (FUNDO AZUL-ESCURO #131227)
+       ========================================== -->
+  <section class="section" id="especialista" style="background-color: #131227; border-bottom: none;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 56px; align-items: center;">
+        
+        <!-- Retrato Autoritário da Aiesa Propenza -->
+        <div class="reveal-on-scroll">
+          <div style="position: relative; border: 1px solid var(--border-white-faint); padding: 12px; background: rgba(19, 18, 39, 0.6); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
+            <img src="assets/aiesa_portrait_dark.jpg" alt="Aiesa Propenza - A Comandante do Marketing Digital" style="width: 100%; height: auto; display: block; filter: contrast(1.04);">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, #0c0b1a 10%, transparent); height: 70px;"></div>
+          </div>
+        </div>
+
+        <!-- Conteúdo Institucional da Especialista -->
+        <div class="reveal-on-scroll">
+          <div class="eyebrow">A Especialista</div>
+          <h2 style="font-size: clamp(2.2rem, 3.5vw, 3rem); margin-bottom: 8px;">
+            Prazer, <span class="font-gold-gradient">Aiesa Propenza</span>
+          </h2>
+          <div style="font-size: 1.1rem; color: var(--gold-start); font-weight: 600; margin-bottom: 24px;">
+            A Comandante do Marketing Digital
+          </div>
+
+          <p style="color: var(--color-text-muted); font-size: 1.05rem; line-height: 1.6; margin-bottom: 20px;">
+            Com quase 10 anos de mercado do Grupo Propenza, Aiesa lidera estratégias de aquisição, estruturação de canais e inteligência de vendas para empresas que faturam múltiplos dígitos mensais.
+          </p>
+
+          <p style="color: var(--color-text-muted); font-size: 1rem; line-height: 1.6; margin-bottom: 32px;">
+            Sua visão parte de um princípio inegociável: <em>crescimento não é sorte nem anúncio avulso; crescimento é sistema</em>. No Growth Map, ela conduz pessoalmente a análise e a apresentação para que o decisor saiba exatamente para onde direcionar cada real investido.
+          </p>
+
+          <!-- Números e Autoridade -->
+          <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; border-top: 1px solid var(--border-white-faint); padding-top: 24px; margin-bottom: 32px;">
+            <div>
+              <div style="font-size: 1.75rem; font-weight: 800; color: #fff;">10 anos</div>
+              <div style="font-size: 0.8rem; color: var(--color-text-dim);">de mercado do Grupo</div>
+            </div>
+            <div>
+              <div style="font-size: 1.75rem; font-weight: 800; color: var(--gold-start);">Centenas</div>
+              <div style="font-size: 0.8rem; color: var(--color-text-dim);">de diagnósticos entregues</div>
+            </div>
+            <div>
+              <div style="font-size: 1.75rem; font-weight: 800; color: #fff;">100%</div>
+              <div style="font-size: 0.8rem; color: var(--color-text-dim);">guiado por dados reais</div>
+            </div>
+          </div>
+
+          <!-- Citação oficial Aiesa Propenza -->
+          <div style="margin: 24px 0; border-left: 2px solid var(--gold-start); padding-left: 20px;">
+            <p style="font-style: italic; color: #fff; font-size: 1.05rem; line-height: 1.55;">
+              "O Growth Map nasceu porque cansei de ver empresário rasgando dinheiro em marketing sem saber o porquê. Antes de gastar mais, você precisa saber onde está pisando."
+            </p>
+          </div>
+
+          <button type="button" class="btn btn-gold open-modal-btn">
+            Falar com a equipe da Aiesa
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 9: QUEM É O GRUPO PROPENZA
+       ========================================== -->
+  <section class="section" id="grupo-propenza" style="padding-top: 40px;">
+    <!-- Marca d'água sutil do símbolo Propenza -->
+    <img src="assets/propenza_star.png" alt="" class="bg-watermark bg-watermark-star" style="width: 550px; right: -80px; top: 10%;">
+
+    <div class="container">
+      
+      <!-- Cabeçalho Institucional do Grupo -->
+      <div class="reveal-on-scroll" style="border-top: 1px solid var(--border-white-faint); padding-top: 60px; max-width: 850px;">
+        <div class="eyebrow">Quem está por trás do Growth Map</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 20px;">
+          Um grupo de crescimento, <span class="font-gold-gradient">não uma agência de posts.</span>
+        </h2>
+        <p style="color: var(--color-text-muted); font-size: 1.1rem; line-height: 1.65; margin-bottom: 24px;">
+          O Grupo Propenza é um grupo de soluções de crescimento empresarial, guiadas por dados, com quase 10 anos de mercado. Conectamos marketing, tráfego pago e orgânico, performance, vendas, CRM e inteligência artificial e operacional para gerar previsibilidade de receita. Crescimento não é anúncio, crescimento é sistema. Por isso, antes de executar, a gente diagnostica.
+        </p>
+      </div>
+
+      <!-- As 4 Unidades Especializadas -->
+      <div style="margin-top: 48px;">
+        <div style="font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-start); font-weight: 700;">
+          Nossas Unidades Especializadas
+        </div>
+
+        <div class="units-grid">
+          
+          <!-- Unidade StayHosting -->
+          <div class="unit-card reveal-on-scroll">
+            <div>
+              <div class="unit-logo-container">
+                <img src="assets/unit_stayhosting.png" alt="StayHosting">
+              </div>
+              <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">StayHosting</h4>
+              <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.55;">
+                A implementação que faz você fechar reservas o ano todo. Especializada em hotéis, pousadas e cabanas que precisam de previsibilidade, não apenas sazonalidade. Estrutura uma máquina de reservas diretas contínuas.
+              </p>
+            </div>
+            <a href="https://propenza.com.br" target="_blank" rel="noopener" class="unit-link">
+              Saber mais <span>→</span>
+            </a>
+          </div>
+
+          <!-- Unidade EloSaaS -->
+          <div class="unit-card reveal-on-scroll">
+            <div>
+              <div class="unit-logo-container">
+                <img src="assets/unit_elosaas.png" alt="EloSaaS">
+              </div>
+              <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">EloSaaS</h4>
+              <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.55;">
+                A expansão do seu SaaS. Para SaaS que precisam crescer sem perder controle. Conecta produto, marketing e vendas em uma lógica única de crescimento sustentável.
+              </p>
+            </div>
+            <a href="https://propenza.com.br" target="_blank" rel="noopener" class="unit-link">
+              Saber mais <span>→</span>
+            </a>
+          </div>
+
+          <!-- Unidade BaseB2B -->
+          <div class="unit-card reveal-on-scroll">
+            <div>
+              <div class="unit-logo-container">
+                <img src="assets/unit_baseb2b.png" alt="BaseB2B">
+              </div>
+              <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">BaseB2B</h4>
+              <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.55;">
+                A estrutura que sustenta vendas previsíveis. Antes de escalar o topo, fortalece o chão. Organiza operação, CRM e canais de aquisição para empresas que vendem diretamente para empresas.
+              </p>
+            </div>
+            <a href="https://propenza.com.br" target="_blank" rel="noopener" class="unit-link">
+              Saber mais <span>→</span>
+            </a>
+          </div>
+
+          <!-- Unidade NexoCommerce -->
+          <div class="unit-card reveal-on-scroll">
+            <div>
+              <div class="unit-logo-container">
+                <img src="assets/unit_nexocommerce.png" alt="NexoCommerce">
+              </div>
+              <h4 style="font-size: 1.15rem; color: #fff; margin-bottom: 10px;">NexoCommerce</h4>
+              <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.55;">
+                Onde dados, conversão e margem se conectam. Para e-commerces que precisam vender mais sem sangrar margem. Une tráfego de alta conversão, recompra e inteligência de dados operacionais.
+              </p>
+            </div>
+            <a href="https://propenza.com.br" target="_blank" rel="noopener" class="unit-link">
+              Saber mais <span>→</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Faixa de Destaque -->
+        <div class="reveal-on-scroll" style="margin-top: 36px; border: 1px solid var(--border-white-faint); background: rgba(24, 23, 51, 0.4); padding: 24px 32px;">
+          <p style="color: var(--color-text-light); font-size: 1rem; line-height: 1.6;">
+            <strong>E não paramos nessas quatro.</strong> Além das unidades especializadas, o Grupo atende empresas de outros nichos. O Growth Map é aberto a qualquer segmento com faturamento a partir de <strong>R$ 80 mil por mês</strong>.
+          </p>
+          <div style="margin-top: 12px; font-weight: 700; color: var(--gold-start); font-size: 0.95rem;">
+            Primeiro o diagnóstico, depois a execução. Por isso o Growth Map vem antes de qualquer assessoria.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 10: INVESTIMENTO (BRANCA 3/3)
+       ========================================== -->
+  <section class="section section-white" id="investimento">
+    <div class="container">
+      <div class="reveal-on-scroll" style="text-align: center; max-width: 700px; margin: 0 auto 48px;">
+        <div class="eyebrow eyebrow-dark" style="justify-content: center;">Investimento</div>
+        <h2 style="font-size: clamp(2.2rem, 3.8vw, 3.2rem); margin-bottom: 14px;">
+          O Growth Map custa R$ 997.
+        </h2>
+        <p style="font-size: 1.05rem; color: var(--color-text-dark-muted);">
+          Valor único, sem mensalidade e sem contrato de serviço. A cobrança acontece depois da reunião de alinhamento de 30 minutos, quando confirmamos que o Growth Map faz sentido para você.
+        </p>
+      </div>
+
+      <!-- Card de Preço em Destaque -->
+      <div class="price-card reveal-on-scroll">
+        <div style="font-size: 0.8125rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #131227;">
+          DIAGNÓSTICO ESTRATÉGICO COMPLETO
+        </div>
+        
+        <div class="price-value">
+          R$ 997
+        </div>
+        <div style="font-size: 0.95rem; color: #635f75; margin-bottom: 28px;">
+          Pagamento único · Sem fidelidade ou taxas ocultas
+        </div>
+
+        <div style="border-top: 1px solid var(--border-dark-faint); border-bottom: 1px solid var(--border-dark-faint); padding: 24px 0; margin-bottom: 32px;">
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+            <li style="display: flex; gap: 12px; color: #131227; font-size: 0.95rem;">
+              <span style="color: #b38539; font-weight: 800;">✓</span>
+              <span>Estudo completo com dados internos e externos</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: #131227; font-size: 0.95rem;">
+              <span style="color: #b38539; font-weight: 800;">✓</span>
+              <span>Dossiê em PDF e roadmap priorizado</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: #131227; font-size: 0.95rem;">
+              <span style="color: #b38539; font-weight: 800;">✓</span>
+              <span>Apresentação ao vivo, gravada</span>
+            </li>
+            <li style="display: flex; gap: 12px; color: #131227; font-size: 0.95rem;">
+              <span style="color: #b38539; font-weight: 800;">✓</span>
+              <span>Acordo de sigilo dos seus dados</span>
+            </li>
+          </ul>
+        </div>
+
+        <div style="text-align: center;">
+          <button type="button" class="btn btn-dark open-modal-btn" style="width: 100%; padding: 20px; font-size: 1.1rem; font-weight: 800;">
+            Candidatar minha empresa
+          </button>
+          <div class="microcopy" style="margin-top: 12px;">
+            Antes, avaliamos se o Growth Map faz sentido para o seu momento.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 11: PERGUNTAS FREQUENTES (ACORDEÃO)
+       ========================================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="reveal-on-scroll" style="text-align: center; max-width: 700px; margin: 0 auto 56px;">
+        <div class="eyebrow" style="justify-content: center;">Perguntas Frequentes</div>
+        <h2 style="font-size: clamp(2rem, 3.2vw, 2.75rem); margin-bottom: 16px;">
+          Tire suas dúvidas antes de se <span class="font-gold-gradient">candidatar.</span>
+        </h2>
+        <p style="color: var(--color-text-muted); font-size: 1.05rem;">
+          Transparência total sobre nosso escopo, processo de trabalho e entrega.
+        </p>
+      </div>
+
+      <!-- Lista de Acordeão -->
+      <div class="faq-list">
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>O Growth Map é gratuito?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Não. O investimento é de R$ 997, valor único, cobrado depois da reunião de alinhamento. A conversa de 30 minutos é sem custo.
+          </div>
+        </div>
+
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>Preciso contratar a Propenza depois?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Não. O plano é seu e pode ser executado pelo seu time, pela sua agência ou por nós.
+          </div>
+        </div>
+
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>Vocês vão avaliar a minha agência?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Sim, se for do seu interesse. A avaliação é técnica e baseada em dados: o que está certo, o que pode melhorar e o que falta. O objetivo é alinhar, não apontar culpados.
+          </div>
+        </div>
+
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>Preciso dar acesso às minhas contas?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            Para a análise interna, sim, com acessos de leitura e sob acordo de sigilo. Sem eles, o estudo fica limitado ao cenário externo, e isso é definido na reunião de alinhamento.
+          </div>
+        </div>
+
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>Em quanto tempo recebo?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            A análise leva 7 dias úteis após o envio do briefing completo.
+          </div>
+        </div>
+
+        <div class="faq-item reveal-on-scroll">
+          <button class="faq-question">
+            <span>Qual o faturamento mínimo?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            A partir de R$ 80 mil por mês.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DOBRA 12: CTA FINAL + RODAPÉ (MAIS ESCURA #0C0B1A)
+       ========================================== -->
+  <section class="section section-darker" id="cta-final" style="padding-top: 100px; padding-bottom: 70px;">
+    <div class="container" style="text-align: center; max-width: 820px;">
+      
+      <div class="reveal-on-scroll">
+        <h2 id="cta-headline" style="font-size: clamp(2.4rem, 4vw, 3.4rem); margin-bottom: 20px;">
+          Primeiro o mapa. <span class="font-gold-gradient">Depois a rota.</span>
+        </h2>
+        
+        <p style="font-size: 1.15rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 36px;">
+          Se a sua empresa já cresceu o suficiente para precisar de método, candidate-se. Se fizer sentido para os dois lados, começamos.
+        </p>
+
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 70px;">
+          <button type="button" class="btn btn-gold open-modal-btn" style="padding: 20px 48px; font-size: 1.1rem;">
+            Candidatar minha empresa ao Growth Map
+          </button>
+          <span class="microcopy">
+            Investimento de R$ 997, cobrado após a reunião de alinhamento.
+          </span>
+        </div>
+      </div>
+
+      <!-- Rodapé Institucional Completo -->
+      <footer style="border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 48px; text-align: center; color: var(--color-text-dim); font-size: 0.8125rem; line-height: 1.8;">
+        
+        <!-- Logo Horizontal no Rodapé -->
+        <div style="margin-bottom: 24px;">
+          <img src="assets/propenza_logo_horizontal.png" alt="Grupo Propenza" style="height: 34px; width: auto; object-fit: contain; opacity: 0.9;">
+        </div>
+
+        <div style="margin-bottom: 12px; display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; color: var(--color-text-muted);">
+          <span>@aiesapropenza</span>
+          <span>·</span>
+          <a href="https://propenza.com.br" target="_blank" rel="noopener" style="color: var(--gold-start); text-decoration: none;">propenza.com.br</a>
+          <span>·</span>
+          <span>WhatsApp (49) 99924-6972</span>
+          <span>·</span>
+          <span>Rua José Clementino Bettega, 120, Curitiba/PR</span>
+        </div>
+        
+        <div style="margin-bottom: 14px;">
+          <a href="https://instagram.com/aiesapropenza" target="_blank" rel="noopener" style="color: var(--color-text-muted); text-decoration: none; margin: 0 8px;">Instagram</a>
+          <a href="https://linkedin.com/company/propenza" target="_blank" rel="noopener" style="color: var(--color-text-muted); text-decoration: none; margin: 0 8px;">LinkedIn</a>
+        </div>
+
+        <div>
+          © 2026 Grupo Propenza Marketing LTDA · CNPJ 48.089.280/0001-82 · Todos os direitos reservados.
+        </div>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       POP-UP MODAL (FORMULÁRIO DE CANDIDATURA)
+       ========================================== -->
+    <!-- =========================================================================
+       MODAL LIGHTBOX DE PRINTS REAIS EM ALTA DEFINIÇÃO
+       ========================================================================= -->
+  <div class="print-lightbox" id="print-lightbox-modal" role="dialog" aria-modal="true">
+    <div class="print-lightbox-container">
+      <div class="print-lightbox-header">
+        <div>
+          <span style="font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-start); font-weight: 800;">
+            AUDITORIA OFICIAL &middot; GRUPO PROPENZA
+          </span>
+          <h4 id="print-lightbox-title" style="color: #fff; font-size: 1.05rem; margin-top: 2px;">
+            Growth Map
+          </h4>
+        </div>
+        <button type="button" class="print-lightbox-close" id="print-lightbox-close" aria-label="Fechar visualização">&times;</button>
+      </div>
+      <div class="print-lightbox-img-wrap">
+        <img id="print-lightbox-img" src="" alt="Print do Growth Map ampliado">
+      </div>
+    </div>
+  </div>
+
+<div class="modal-overlay" id="candidatura-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Fechar pop-up">✕</button>
+
+      <!-- Formulário de Candidatura -->
+      <div id="modal-form-container">
+        <h3 id="modal-title" style="font-size: 1.6rem; color: #fff; margin-bottom: 10px; font-weight: 800;">
+          Candidate sua empresa ao <span class="font-gold-gradient">Growth Map</span>
+        </h3>
+        
+        <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.5; margin-bottom: 24px;">
+          Leva cerca de 1 minuto. Nosso time analisa a candidatura e retorna para marcar uma conversa de 30 minutos. O Growth Map tem investimento de R$ 997, cobrado só depois dessa conversa.
+        </p>
+
+        <form id="growth-map-form" novalidate>
+          
+          <!-- Campos Ocultos Obrigatórios -->
+          <input type="hidden" name="variante" id="field-variante" value="A">
+          <input type="hidden" name="utm_source" id="field-utm-source" value="">
+          <input type="hidden" name="utm_medium" id="field-utm-medium" value="">
+          <input type="hidden" name="utm_campaign" id="field-utm-campaign" value="">
+          <input type="hidden" name="utm_term" id="field-utm-term" value="">
+          <input type="hidden" name="utm_content" id="field-utm-content" value="">
+
+          <!-- Nome Completo -->
+          <div class="form-group">
+            <label class="form-label" for="lead-nome">Nome completo *</label>
+            <input type="text" id="lead-nome" name="nome" class="form-input" placeholder="Seu nome e sobrenome" required>
+          </div>
+
+          <!-- WhatsApp & E-mail -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+            <div class="form-group">
+              <label class="form-label" for="lead-whatsapp">WhatsApp *</label>
+              <input type="tel" id="lead-whatsapp" name="whatsapp" class="form-input" placeholder="(DDD) 99999-9999" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lead-email">E-mail</label>
+              <input type="email" id="lead-email" name="email" class="form-input" placeholder="seuemail@empresa.com.br">
+            </div>
+          </div>
+
+          <!-- Nome da Empresa & Cargo -->
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+            <div class="form-group">
+              <label class="form-label" for="lead-empresa">Nome da empresa *</label>
+              <input type="text" id="lead-empresa" name="empresa" class="form-input" placeholder="Razão social ou nome fantasia" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="lead-cargo">Seu cargo *</label>
+              <input type="text" id="lead-cargo" name="cargo" class="form-input" placeholder="Ex: Sócio, Diretor, CEO, Gestor" required>
+            </div>
+          </div>
+
+          <!-- Faturamento Médio Mensal -->
+          <div class="form-group">
+            <label class="form-label" for="lead-faturamento">Faturamento médio mensal *</label>
+            <select id="lead-faturamento" name="faturamento" class="form-select" required>
+              <option value="" disabled selected>Selecione a faixa de faturamento</option>
+              <option value="Ate R$ 80 mil">Até R$ 80 mil</option>
+              <option value="R$ 80 a 150 mil">R$ 80 a 150 mil</option>
+              <option value="R$ 150 a 300 mil">R$ 150 a 300 mil</option>
+              <option value="R$ 300 a 500 mil">R$ 300 a 500 mil</option>
+              <option value="Acima de R$ 500 mil">Acima de R$ 500 mil</option>
+            </select>
+          </div>
+
+          <!-- Investimento Mensal em Marketing -->
+          <div class="form-group">
+            <label class="form-label" for="lead-investimento">Investimento mensal atual em marketing *</label>
+            <select id="lead-investimento" name="investimento" class="form-select" required>
+              <option value="" disabled selected>Selecione o valor investido por mês</option>
+              <option value="Ainda nao invisto">Ainda não invisto</option>
+              <option value="Ate R$ 3 mil">Até R$ 3 mil</option>
+              <option value="R$ 3 a 7 mil">R$ 3 a 7 mil</option>
+              <option value="R$ 7 a 15 mil">R$ 7 a 15 mil</option>
+              <option value="Acima de R$ 15 mil">Acima de R$ 15 mil</option>
+            </select>
+          </div>
+
+          <!-- Quem decide sobre esse investimento -->
+          <div class="form-group">
+            <label class="form-label" for="lead-decisor">Quem decide sobre esse investimento? *</label>
+            <select id="lead-decisor" name="decisor" class="form-select" required>
+              <option value="" disabled selected>Selecione sua autonomia de decisão</option>
+              <option value="Eu decido sozinho(a)">Eu decido sozinho(a)</option>
+              <option value="Eu decido junto com socio(a) ou diretoria, e essa pessoa pode participar da conversa">Eu decido junto com sócio(a) ou diretoria, e essa pessoa pode participar da conversa</option>
+              <option value="Preciso da aprovacao de alguem que nao participara da conversa">Preciso da aprovação de alguém que não participará da conversa</option>
+            </select>
+          </div>
+
+          <!-- Checkbox Obrigatória de Ciência dos R$ 997 -->
+          <label class="form-checkbox-label">
+            <input type="checkbox" id="lead-ciencia" name="ciencia" class="form-checkbox" required>
+            <span>Estou ciente de que o Growth Map tem investimento de <strong>R$ 997</strong>, cobrado somente após a conversa de alinhamento.</span>
+          </label>
+
+          <!-- Botão de Envio -->
+          <button type="submit" class="btn btn-gold" style="width: 100%; padding: 18px; font-size: 1.05rem; font-weight: 800; margin-top: 10px;">
+            Candidatar minha empresa
+          </button>
+
+          <!-- Consentimento LGPD -->
+          <div style="font-size: 0.75rem; color: var(--color-text-dim); text-align: center; margin-top: 12px; line-height: 1.4;">
+            Ao enviar, você autoriza o contato do Grupo Propenza por WhatsApp e e-mail. Seus dados estão protegidos por sigilo.
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Telas de Confirmação Dentro do Pop-up -->
+      <div id="modal-success-screen" class="modal-success-screen">
+        <div style="width: 60px; height: 60px; background: rgba(215, 175, 111, 0.15); border: 1px solid var(--gold-start); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 1.75rem; color: var(--gold-start);">
+          ✓
+        </div>
+        
+        <h3 style="font-size: 1.6rem; color: #fff; margin-bottom: 16px; font-weight: 800;">
+          Candidatura recebida.
+        </h3>
+
+        <!-- Mensagem Padrão (Faturamento >= R$ 80k) -->
+        <p id="success-msg-qualified" style="color: var(--color-text-light); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
+          Candidatura recebida. Nosso time já te chamou no WhatsApp, para agendar sua conversa de 30 minutos antes do Growth Map.
+        </p>
+
+        <!-- Mensagem Alternativa (Faturamento < R$ 80k) -->
+        <p id="success-msg-unqualified" style="display: none; color: var(--color-text-light); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
+          Obrigado pelo interesse. Nosso time vai te chamar!
+        </p>
+
+        <button type="button" class="btn btn-outline-gold" id="btn-modal-done" style="padding: 12px 32px;">
+          Fechar janela
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+
+  
+
+
+  <script>
+    window.addEventListener('DOMContentLoaded', function() {
+      const btn = document.querySelector('.variant-btn[data-v="A"]');
+      if (btn) btn.click();
+    });
+  </script>
+</body>
+
+</html>
