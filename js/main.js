@@ -41,6 +41,15 @@
       microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
       roadmapTitle: 'Plano de marketing e captação para 2027',
       ctaHeadline: 'Em 2027, venda no digital com um plano, <span class="font-gold-gradient">não com tentativa e erro.</span>'
+    },
+    E: {
+      eyebrow: 'Growth Map 2027 | Grupo Propenza',
+      headline: 'Seu planejamento para vender mais em 2027, <span class="font-gold-gradient">pronto em 7 dias úteis.</span>',
+      subheadline: 'O Growth Map é um estudo feito só para a sua empresa. Ele cruza os seus dados de marketing e vendas com os do mercado e entrega o plano do que fazer em 2027: quanto investir, em quais canais e o que priorizar primeiro.',
+      microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
+      ctaButton: 'Quero planejar 2027 com o Growth Map',
+      roadmapTitle: 'Plano de marketing e captação para 2027',
+      ctaHeadline: 'Em 2027, venda no digital com um plano, <span class="font-gold-gradient">não com tentativa e erro.</span>'
     }
   };
 
@@ -49,6 +58,8 @@
   const heroHeadline = document.getElementById('hero-headline');
   const heroSubheadline = document.getElementById('hero-subheadline');
   const heroMicrocopy = document.getElementById('hero-microcopy');
+  const heroCta = document.getElementById('hero-cta');
+  const DEFAULT_CTA = 'Quero me candidatar ao Growth Map';
   const roadmapDeliverableTitle = document.getElementById('roadmap-deliverable-title');
   const ctaHeadline = document.getElementById('cta-headline');
   const hiddenVarianteField = document.getElementById('field-variante');
@@ -62,6 +73,7 @@
     if (heroHeadline) heroHeadline.innerHTML = data.headline;
     if (heroSubheadline) heroSubheadline.innerHTML = data.subheadline;
     if (heroMicrocopy) heroMicrocopy.innerHTML = data.microcopy;
+    if (heroCta) heroCta.textContent = data.ctaButton || DEFAULT_CTA;
     if (roadmapDeliverableTitle) roadmapDeliverableTitle.innerHTML = data.roadmapTitle;
     if (ctaHeadline) ctaHeadline.innerHTML = data.ctaHeadline;
 
@@ -186,40 +198,32 @@
   // =========================================================================
   const form = document.getElementById('growth-map-form');
   const successQualified = document.getElementById('success-msg-qualified');
-  const successUnqualified = document.getElementById('success-msg-unqualified');
 
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
 
-      // Validação básica de obrigatoriedade
+      // Validação do formulário curto (todos obrigatórios)
       const nome = document.getElementById('lead-nome').value.trim();
-      const whatsapp = document.getElementById('lead-whatsapp').value.trim();
       const email = document.getElementById('lead-email').value.trim();
-      const empresa = document.getElementById('lead-empresa').value.trim();
+      const whatsapp = document.getElementById('lead-whatsapp').value.trim();
       const cargo = document.getElementById('lead-cargo').value.trim();
-      const faturamento = document.getElementById('lead-faturamento').value;
-      const investimento = document.getElementById('lead-investimento').value;
-      const decisor = document.getElementById('lead-decisor').value;
-      const ciencia = document.getElementById('lead-ciencia').checked;
+      const funcionarios = document.getElementById('lead-funcionarios').value;
+      const investeEl = form.querySelector('input[name="investe_mkt"]:checked');
+      const investe_mkt = investeEl ? investeEl.value : '';
 
-      // Regra do Brief: preencher pelo menos WhatsApp ou e-mail
-      if (!nome || (!whatsapp && !email) || !empresa || !cargo || !faturamento || !investimento || !decisor || !ciencia) {
-        alert('Por favor, preencha todos os campos obrigatórios (incluindo WhatsApp ou E-mail e ciência do valor).');
+      if (!nome || !email || !whatsapp || !cargo || !funcionarios || !investe_mkt) {
+        alert('Por favor, preencha todos os campos.');
         return;
       }
 
-      // Dados para envio / webhook
       const payload = {
         nome,
-        whatsapp,
         email,
-        empresa,
+        whatsapp,
         cargo,
-        faturamento,
-        investimento,
-        decisor,
-        ciencia,
+        funcionarios,
+        investe_mkt,
         variante: hiddenVarianteField ? hiddenVarianteField.value : 'A',
         utm_source: utmFields.utm_source ? utmFields.utm_source.value : '',
         utm_medium: utmFields.utm_medium ? utmFields.utm_medium.value : '',
@@ -237,7 +241,7 @@
           window.fbq('track', 'Lead', {
             content_name: 'Growth Map Candidatura',
             variant: payload.variante,
-            faturamento: payload.faturamento
+            investe_mkt: payload.investe_mkt
           });
         }
         if (typeof window.gtag === 'function') {
@@ -255,14 +259,7 @@
         console.warn('[Propenza] Aviso de rastreamento de pixel:', err);
       }
 
-      // Regra do Brief: Se faturamento for "Até R$ 80 mil", mensagem muda
-      if (faturamento === 'Ate R$ 80 mil') {
-        if (successQualified) successQualified.style.display = 'none';
-        if (successUnqualified) successUnqualified.style.display = 'block';
-      } else {
-        if (successQualified) successQualified.style.display = 'block';
-        if (successUnqualified) successUnqualified.style.display = 'none';
-      }
+      if (successQualified) successQualified.style.display = 'block';
 
       // Alterna para tela de confirmação dentro do pop-up
       if (modalFormContainer) modalFormContainer.style.display = 'none';

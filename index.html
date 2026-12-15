@@ -30,6 +30,7 @@
       <button type="button" class="variant-btn" data-v="B" title="Dor da decisão">Versão B (Decisão)</button>
       <button type="button" class="variant-btn" data-v="C" title="Validar trabalho atual">Versão C (Auditoria)</button>
       <button type="button" class="variant-btn" data-v="D" title="Planejamento 2027">Versão D (2027)</button>
+      <button type="button" class="variant-btn" data-v="E" title="Planejamento 2027 em 7 dias">Versão E (Plano 2027)</button>
     </div>
   </div>
 
@@ -78,7 +79,7 @@
           </p>
 
           <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px;">
-            <button type="button" class="btn btn-gold open-modal-btn" style="padding: 18px 42px; font-size: 1.05rem;">
+            <button type="button" class="btn btn-gold open-modal-btn" id="hero-cta" style="padding: 18px 42px; font-size: 1.05rem;">
               Quero me candidatar ao Growth Map
             </button>
             <span class="microcopy" id="hero-microcopy">
@@ -93,17 +94,12 @@
             <!-- Glow difuso na silhueta -->
             <div class="ambient-glow" style="width: 380px; height: 380px; top: 15%; left: 10%; filter: blur(70px); opacity: 0.3;"></div>
             
-            <!-- Foto de Destaque Aiesa Propenza (Camisa Bordô + Monumento Escadas) -->
-            <img src="assets/aiesa_hero_red.png" alt="Aiesa Propenza - Growth Map" style="width: 100%; height: auto; display: block; position: relative; z-index: 1; filter: contrast(1.05) drop-shadow(0 20px 40px rgba(0,0,0,0.85));">
-            
-            <!-- Badge 1 (Superior Direito): R$ 997 -->
-            <div style="position: absolute; top: 6px; right: -28px; background: rgba(12, 11, 26, 0.94); backdrop-filter: blur(14px); border: 1px solid var(--gold-start); padding: 12px 20px; box-shadow: 0 16px 36px rgba(0,0,0,0.7); z-index: 2;">
-              <div style="font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-start); font-weight: 800;">DIAGNÓSTICO 360°</div>
-              <div style="font-size: 1.25rem; font-weight: 900; color: #fff;">R$ 997 <span style="font-size: 0.75rem; font-weight: 500; color: var(--color-text-muted);">/ taxa única</span></div>
-            </div>
+            <!-- Foto de Destaque Aiesa Propenza -->
+            <img src="assets/aiesa_imponente.png" alt="Aiesa Propenza - Comandante do Marketing" style="width: 100%; height: auto; display: block; position: relative; z-index: 1; filter: contrast(1.05) drop-shadow(0 24px 48px rgba(0,0,0,0.85));">
+            <div class="aiesa-caption"><div class="aiesa-caption-name">Aiesa Propenza</div><div class="aiesa-caption-role">Comandante do Marketing</div></div>
 
             <!-- Badge 2 (Inferior Esquerdo): Dados Auditados -->
-            <div style="position: absolute; bottom: 24px; left: -16px; background: rgba(12, 11, 26, 0.94); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.22); padding: 12px 18px; box-shadow: 0 16px 36px rgba(0,0,0,0.7); z-index: 2;">
+            <div style="position: absolute; bottom: 100px; left: -16px; background: rgba(12, 11, 26, 0.94); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.22); padding: 12px 18px; box-shadow: 0 16px 36px rgba(0,0,0,0.7); z-index: 2;">
               <div style="display: flex; align-items: center; gap: 8px;">
                 <span style="display: inline-block; width: 8px; height: 8px; background: #3ddc84;"></span>
                 <span style="font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.12em; color: #fff; font-weight: 700;">DADOS AUDITADOS</span>
@@ -822,9 +818,9 @@
         <!-- Retrato Autoritário da Aiesa Propenza -->
         <div class="reveal-on-scroll">
           <div style="position: relative; border: 1px solid var(--border-white-faint); padding: 12px; background: rgba(19, 18, 39, 0.6); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
-            <img src="assets/aiesa_portrait_dark.jpg" alt="Aiesa Propenza - A Comandante do Marketing Digital" style="width: 100%; height: auto; display: block; filter: contrast(1.04);">
-            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, #0c0b1a 10%, transparent); height: 70px;"></div>
+            <img src="assets/aiesa_imponente.png" alt="Aiesa Propenza - Comandante do Marketing" style="width: 100%; height: auto; display: block;">
           </div>
+          <div class="aiesa-caption"><div class="aiesa-caption-name">Aiesa Propenza</div><div class="aiesa-caption-role">Comandante do Marketing</div></div>
         </div>
 
         <!-- Conteúdo Institucional da Especialista -->
@@ -1220,7 +1216,7 @@
         </h3>
         
         <p style="color: var(--color-text-muted); font-size: 0.875rem; line-height: 1.5; margin-bottom: 24px;">
-          Leva cerca de 1 minuto. Nosso time analisa a candidatura e retorna para marcar uma conversa de 30 minutos. O Growth Map tem investimento de R$ 997, cobrado só depois dessa conversa.
+          Leva menos de 1 minuto. Nosso time analisa a candidatura e retorna para marcar uma conversa de 30 minutos. O Growth Map tem investimento de R$ 997, cobrado só depois dessa conversa.
         </p>
 
         <form id="growth-map-form" novalidate>
@@ -1233,78 +1229,51 @@
           <input type="hidden" name="utm_term" id="field-utm-term" value="">
           <input type="hidden" name="utm_content" id="field-utm-content" value="">
 
-          <!-- Nome Completo -->
+          <!-- Nome -->
           <div class="form-group">
-            <label class="form-label" for="lead-nome">Nome completo *</label>
+            <label class="form-label" for="lead-nome">Nome *</label>
             <input type="text" id="lead-nome" name="nome" class="form-input" placeholder="Seu nome e sobrenome" required>
           </div>
 
-          <!-- WhatsApp & E-mail -->
+          <!-- E-mail & WhatsApp -->
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
+            <div class="form-group">
+              <label class="form-label" for="lead-email">E-mail *</label>
+              <input type="email" id="lead-email" name="email" class="form-input" placeholder="seuemail@empresa.com.br" required>
+            </div>
             <div class="form-group">
               <label class="form-label" for="lead-whatsapp">WhatsApp *</label>
               <input type="tel" id="lead-whatsapp" name="whatsapp" class="form-input" placeholder="(DDD) 99999-9999" required>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="lead-email">E-mail</label>
-              <input type="email" id="lead-email" name="email" class="form-input" placeholder="seuemail@empresa.com.br">
-            </div>
           </div>
 
-          <!-- Nome da Empresa & Cargo -->
+          <!-- Cargo & Funcionários -->
           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;">
             <div class="form-group">
-              <label class="form-label" for="lead-empresa">Nome da empresa *</label>
-              <input type="text" id="lead-empresa" name="empresa" class="form-input" placeholder="Razão social ou nome fantasia" required>
+              <label class="form-label" for="lead-cargo">Cargo *</label>
+              <input type="text" id="lead-cargo" name="cargo" class="form-input" placeholder="Ex: Sócio, Diretor, CEO" required>
             </div>
             <div class="form-group">
-              <label class="form-label" for="lead-cargo">Seu cargo *</label>
-              <input type="text" id="lead-cargo" name="cargo" class="form-input" placeholder="Ex: Sócio, Diretor, CEO, Gestor" required>
+              <label class="form-label" for="lead-funcionarios">Quantidade de funcionários *</label>
+              <select id="lead-funcionarios" name="funcionarios" class="form-select" required>
+                <option value="" disabled selected>Selecione</option>
+                <option value="1 a 10">1 a 10</option>
+                <option value="11 a 50">11 a 50</option>
+                <option value="51 a 200">51 a 200</option>
+                <option value="Acima de 200">Acima de 200</option>
+              </select>
             </div>
           </div>
 
-          <!-- Faturamento Médio Mensal -->
+          <!-- Já investe em marketing digital? -->
           <div class="form-group">
-            <label class="form-label" for="lead-faturamento">Faturamento médio mensal *</label>
-            <select id="lead-faturamento" name="faturamento" class="form-select" required>
-              <option value="" disabled selected>Selecione a faixa de faturamento</option>
-              <option value="Ate R$ 80 mil">Até R$ 80 mil</option>
-              <option value="R$ 80 a 150 mil">R$ 80 a 150 mil</option>
-              <option value="R$ 150 a 300 mil">R$ 150 a 300 mil</option>
-              <option value="R$ 300 a 500 mil">R$ 300 a 500 mil</option>
-              <option value="Acima de R$ 500 mil">Acima de R$ 500 mil</option>
-            </select>
+            <span class="form-label">Já investe em marketing digital? *</span>
+            <div class="form-radio-group">
+              <label class="form-radio-label"><input type="radio" name="investe_mkt" value="Sim, tenho agencia de marketing" required> <span>Sim, tenho agência de marketing</span></label>
+              <label class="form-radio-label"><input type="radio" name="investe_mkt" value="Sim, sozinho"> <span>Sim, sozinho</span></label>
+              <label class="form-radio-label"><input type="radio" name="investe_mkt" value="Ainda nao"> <span>Ainda não</span></label>
+            </div>
           </div>
-
-          <!-- Investimento Mensal em Marketing -->
-          <div class="form-group">
-            <label class="form-label" for="lead-investimento">Investimento mensal atual em marketing *</label>
-            <select id="lead-investimento" name="investimento" class="form-select" required>
-              <option value="" disabled selected>Selecione o valor investido por mês</option>
-              <option value="Ainda nao invisto">Ainda não invisto</option>
-              <option value="Ate R$ 3 mil">Até R$ 3 mil</option>
-              <option value="R$ 3 a 7 mil">R$ 3 a 7 mil</option>
-              <option value="R$ 7 a 15 mil">R$ 7 a 15 mil</option>
-              <option value="Acima de R$ 15 mil">Acima de R$ 15 mil</option>
-            </select>
-          </div>
-
-          <!-- Quem decide sobre esse investimento -->
-          <div class="form-group">
-            <label class="form-label" for="lead-decisor">Quem decide sobre esse investimento? *</label>
-            <select id="lead-decisor" name="decisor" class="form-select" required>
-              <option value="" disabled selected>Selecione sua autonomia de decisão</option>
-              <option value="Eu decido sozinho(a)">Eu decido sozinho(a)</option>
-              <option value="Eu decido junto com socio(a) ou diretoria, e essa pessoa pode participar da conversa">Eu decido junto com sócio(a) ou diretoria, e essa pessoa pode participar da conversa</option>
-              <option value="Preciso da aprovacao de alguem que nao participara da conversa">Preciso da aprovação de alguém que não participará da conversa</option>
-            </select>
-          </div>
-
-          <!-- Checkbox Obrigatória de Ciência dos R$ 997 -->
-          <label class="form-checkbox-label">
-            <input type="checkbox" id="lead-ciencia" name="ciencia" class="form-checkbox" required>
-            <span>Estou ciente de que o Growth Map tem investimento de <strong>R$ 997</strong>, cobrado somente após a conversa de alinhamento.</span>
-          </label>
 
           <!-- Botão de Envio -->
           <button type="submit" class="btn btn-gold" style="width: 100%; padding: 18px; font-size: 1.05rem; font-weight: 800; margin-top: 10px;">
@@ -1313,7 +1282,7 @@
 
           <!-- Consentimento LGPD -->
           <div style="font-size: 0.75rem; color: var(--color-text-dim); text-align: center; margin-top: 12px; line-height: 1.4;">
-            Ao enviar, você autoriza o contato do Grupo Propenza por WhatsApp e e-mail. Seus dados estão protegidos por sigilo.
+            Ao enviar, você autoriza o contato do Grupo Propenza por WhatsApp e e-mail.
           </div>
 
         </form>
@@ -1329,14 +1298,9 @@
           Candidatura recebida.
         </h3>
 
-        <!-- Mensagem Padrão (Faturamento >= R$ 80k) -->
+        <!-- Mensagem de confirmação -->
         <p id="success-msg-qualified" style="color: var(--color-text-light); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
-          Candidatura recebida. Nosso time já te chamou no WhatsApp, para agendar sua conversa de 30 minutos antes do Growth Map.
-        </p>
-
-        <!-- Mensagem Alternativa (Faturamento < R$ 80k) -->
-        <p id="success-msg-unqualified" style="display: none; color: var(--color-text-light); font-size: 1.05rem; line-height: 1.6; margin-bottom: 24px;">
-          Obrigado pelo interesse. Nosso time vai te chamar!
+          Nosso time já te chamou no WhatsApp, para agendar sua conversa de 30 minutos antes do Growth Map.
         </p>
 
         <button type="button" class="btn btn-outline-gold" id="btn-modal-done" style="padding: 12px 32px;">
