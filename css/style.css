@@ -398,28 +398,6 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--gold-start);
 }
 
-.variant-btn-group {
-  display: flex;
-  gap: 4px;
-}
-
-.variant-btn {
-  background: transparent;
-  color: var(--color-text-muted);
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  padding: 2px 10px;
-  font-size: 0.75rem;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.variant-btn.active {
-  background: var(--gradient-gold);
-  color: #131227;
-  border-color: transparent;
-  font-weight: 700;
-}
-
 /* Logo Ticker / Continuous Carousel (Dobra 1) */
 .ticker-wrap {
   width: 100%;

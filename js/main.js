@@ -63,7 +63,6 @@
   const roadmapDeliverableTitle = document.getElementById('roadmap-deliverable-title');
   const ctaHeadline = document.getElementById('cta-headline');
   const hiddenVarianteField = document.getElementById('field-variante');
-  const variantButtons = document.querySelectorAll('.variant-btn');
 
   function applyVariant(vKey) {
     const key = (vKey || 'A').toUpperCase();
@@ -80,29 +79,14 @@
     if (hiddenVarianteField) hiddenVarianteField.value = key;
     document.body.setAttribute('data-variant', key);
 
-    // Atualiza botões do switcher
-    variantButtons.forEach(btn => {
-      btn.classList.toggle('active', btn.getAttribute('data-v') === key);
-    });
-
     console.log(`[Propenza] Variante ativada: Versão ${key}`);
   }
 
-  // Detecta variante via URL (ex: ?v=b ou ?variante=c)
+  // Detecta variante via URL (ex: ?v=b ou ?variante=c) ou pelo data-variant do body
   const urlParams = new URLSearchParams(window.location.search);
-  const detectedVariant = (urlParams.get('v') || urlParams.get('variante') || 'A').toUpperCase();
+  const bodyVariant = document.body.getAttribute('data-variant');
+  const detectedVariant = (urlParams.get('v') || urlParams.get('variante') || bodyVariant || 'A').toUpperCase();
   applyVariant(detectedVariant);
-
-  // Switcher manual no topo
-  variantButtons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      const v = btn.getAttribute('data-v');
-      applyVariant(v);
-      const newUrl = new URL(window.location);
-      newUrl.searchParams.set('v', v.toLowerCase());
-      window.history.replaceState({}, '', newUrl);
-    });
-  });
 
   // =========================================================================
   // 2. UTMs E CAPTURA DE PARÂMETROS OCULTOS
