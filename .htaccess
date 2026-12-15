@@ -3,19 +3,19 @@
   RewriteBase /
 
   # Roteamento de subdomínios para suas respectivas variantes (mantendo a URL limpa)
-  RewriteCond %{HTTP_HOST} ^growthmap1\.propenza\.com\.br$ [NC]
+  RewriteCond %{HTTP_HOST} ^(www\.)?growthmap1\.propenza\.com\.br$ [NC]
   RewriteRule ^(index\.html)?$ versao-a.html [L]
 
-  RewriteCond %{HTTP_HOST} ^growthmap2\.propenza\.com\.br$ [NC]
+  RewriteCond %{HTTP_HOST} ^(www\.)?growthmap2\.propenza\.com\.br$ [NC]
   RewriteRule ^(index\.html)?$ versao-b.html [L]
 
-  RewriteCond %{HTTP_HOST} ^growthmap3\.propenza\.com\.br$ [NC]
+  RewriteCond %{HTTP_HOST} ^(www\.)?growthmap3\.propenza\.com\.br$ [NC]
   RewriteRule ^(index\.html)?$ versao-c.html [L]
 
-  RewriteCond %{HTTP_HOST} ^growthmap4\.propenza\.com\.br$ [NC]
+  RewriteCond %{HTTP_HOST} ^(www\.)?growthmap4\.propenza\.com\.br$ [NC]
   RewriteRule ^(index\.html)?$ versao-d.html [L]
 
-  RewriteCond %{HTTP_HOST} ^growthmap5\.propenza\.com\.br$ [NC]
+  RewriteCond %{HTTP_HOST} ^(www\.)?growthmap5\.propenza\.com\.br$ [NC]
   RewriteRule ^(index\.html)?$ versao-e.html [L]
 </IfModule>
 

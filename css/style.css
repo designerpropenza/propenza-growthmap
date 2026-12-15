@@ -326,26 +326,10 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-text-dark-muted);
 }
 
-/* Navbar & Top Variant Banner */
-.variant-banner {
-  background: #0b0a17;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 6px 20px;
-  font-size: 0.75rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 38px;
-  z-index: 102;
-}
-
+/* Navbar */
 .navbar {
   position: fixed;
-  top: 38px; /* Positioned right below the variant banner */
+  top: 0;
   left: 0;
   width: 100%;
   height: 74px;
