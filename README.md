@@ -1,6 +1,6 @@
 # Growth Map | Grupo Propenza — Landing Page Oficial
 
-Landing page de alta conversão para captação do **Growth Map** (estudo de mercado e tráfego vendido por R$ 997 para empresas que faturam a partir de R$ 80 mil/mês).
+Landing page de alta conversão para captação do **Growth Map** (estudo de mercado e tráfego vendido por R$ 1.500 para empresas que faturam a partir de R$ 80 mil/mês).
 
 Desenvolvida com a identidade visual oficial do **Grupo Propenza** (`#131227`, dourado gradiente `#d7af6f` / `#f1e8d4`, tipografia Gilroy/Poppins, sem bordas arredondadas exceto badges de cápsula circular).
 
@@ -29,7 +29,7 @@ A página principal conta com switcher em tempo real e 4 arquivos dedicados para
 7. **Prova e clientes**: Galeria com lightbox em tela cheia dos relatórios com dados confidenciais tarjados + carrossel monocromático de alta legibilidade.
 8. **A especialista**: Apresentação de Aiesa Propenza com citação oficial e dados de autoridade.
 9. **Quem é o Grupo Propenza**: As 4 unidades verticais (*StayHosting*, *EloSaaS*, *BaseB2B*, *NexoCommerce*) + faixa de outros nichos.
-10. **Investimento**: Card de ancoragem de R$ 997, itens inclusos e ausência estrita de promessas de reembolso.
+10. **Investimento**: Card de ancoragem de R$ 1.500, itens inclusos e ausência estrita de promessas de reembolso.
 11. **Perguntas frequentes**: Acordeão completo com as 6 dúvidas estratégicas respondidas textualmente.
 12. **CTA final e rodapé**: Fechamento com dados institucionais, link para propenza.com.br, WhatsApp e CNPJ 48.089.280/0001-82.
 

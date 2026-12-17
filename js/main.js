@@ -14,7 +14,7 @@
       eyebrow: 'Growth Map | Grupo Propenza',
       headline: 'Você investe em marketing todo mês. <span class="font-gold-gradient">Sabe dizer exatamente o que volta?</span>',
       subheadline: 'O Growth Map é um estudo de mercado e de tráfego feito só para a sua empresa. Cruzamos os seus dados internos com tudo o que existe de informação externa e entregamos um diagnóstico claro: onde você está, o que funciona, o que está drenando verba e para onde direcionar o próximo real investido.',
-      microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
+      microcopy: 'Investimento de R$ 1.500. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
       roadmapTitle: 'Roadmap priorizado',
       ctaHeadline: 'Primeiro o mapa. <span class="font-gold-gradient">Depois a rota.</span>'
     },
@@ -22,7 +22,7 @@
       eyebrow: 'Growth Map | Grupo Propenza',
       headline: 'Quanto investir em marketing e em quais canais? <span class="font-gold-gradient">Pare de decidir no achismo.</span>',
       subheadline: 'Antes de aumentar verba, trocar de canal ou contratar mais gente, você precisa de um mapa. O Growth Map analisa o seu mercado, os seus concorrentes e a sua operação e entrega um plano com a ordem certa: o que investir, onde investir e o que corrigir primeiro.',
-      microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
+      microcopy: 'Investimento de R$ 1.500. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
       roadmapTitle: 'Roadmap priorizado',
       ctaHeadline: 'Primeiro o mapa. <span class="font-gold-gradient">Depois a rota.</span>'
     },
@@ -30,7 +30,7 @@
       eyebrow: 'Growth Map | Grupo Propenza',
       headline: 'Seu marketing está sendo bem feito? <span class="font-gold-gradient">Descubra com uma análise independente.</span>',
       subheadline: 'Quase ninguém audita o trabalho de marketing de forma organizada, e quem entrega raramente é quem avalia. O Growth Map é uma segunda opinião estratégica: analisamos o que a sua agência ou equipe entrega, os seus números e o seu mercado, e mostramos o que está certo, o que está fraco e o que falta.',
-      microcopy: 'Investimento de R$ 997. Serve para quem tem agência, equipe interna ou gestor avulso.',
+      microcopy: 'Investimento de R$ 1.500. Serve para quem tem agência, equipe interna ou gestor avulso.',
       roadmapTitle: 'Roadmap priorizado',
       ctaHeadline: 'Primeiro o mapa. <span class="font-gold-gradient">Depois a rota.</span>'
     },
@@ -38,7 +38,7 @@
       eyebrow: 'Growth Map 2027 | Grupo Propenza',
       headline: 'Entenda de uma vez o que fazer com o seu marketing para <span class="font-gold-gradient">vender no digital em 2027.</span>',
       subheadline: 'O Growth Map analisa o seu marketing, os seus canais de aquisição e a sua performance, e entrega o plano para você entrar em 2027 com captação de leads estruturada. Você descobre onde está hoje, o que manter, o que cortar e onde investir primeiro.',
-      microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
+      microcopy: 'Investimento de R$ 1.500. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
       roadmapTitle: 'Plano de marketing e captação para 2027',
       ctaHeadline: 'Em 2027, venda no digital com um plano, <span class="font-gold-gradient">não com tentativa e erro.</span>'
     },
@@ -46,7 +46,7 @@
       eyebrow: 'Growth Map 2027 | Grupo Propenza',
       headline: 'Seu planejamento para vender mais em 2027, <span class="font-gold-gradient">pronto em 7 dias úteis.</span>',
       subheadline: 'O Growth Map é um estudo feito só para a sua empresa. Ele cruza os seus dados de marketing e vendas com os do mercado e entrega o plano do que fazer em 2027: quanto investir, em quais canais e o que priorizar primeiro.',
-      microcopy: 'Investimento de R$ 997. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
+      microcopy: 'Investimento de R$ 1.500. Antes, avaliamos se o Growth Map faz sentido para o seu momento.',
       ctaButton: 'Quero planejar 2027 com o Growth Map',
       roadmapTitle: 'Plano de marketing e captação para 2027',
       ctaHeadline: 'Em 2027, venda no digital com um plano, <span class="font-gold-gradient">não com tentativa e erro.</span>'
@@ -235,7 +235,7 @@
             event_label: payload.variante
           });
           window.gtag('event', 'generate_lead', {
-            value: 997,
+            value: 1500,
             currency: 'BRL'
           });
         }
